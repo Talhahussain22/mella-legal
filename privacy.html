@@ -27,7 +27,7 @@ footer { margin-top: 48px; color: #7A6676; font-size: 14px; }
 <nav><a class="brand" href="./">Mella</a>
 <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="./">Support</a></nav>
 <h1>Mella Privacy Policy</h1>
-<p>Last updated: 20 December 2026</p>
+<p>Last updated: 23 December 2026</p>
 <p>Mella is a pregnancy and wellbeing companion. This policy explains what Mella stores, why, who processes it, and the choices you have. Mella is published by the developer shown on its App Store and Google Play listing ("we"). Contact: <a href="mailto:th47555@gmail.com">th47555@gmail.com</a>.</p>
 <h2>The short version</h2>
 <ul>
@@ -48,24 +48,25 @@ footer { margin-top: 48px; color: #7A6676; font-size: 14px; }
 </ul>
 <p>This is health information. We use it only to provide the app's features to you.</p>
 <p><strong>Community (optional).</strong> If you join, your chosen pseudonym, posts, comments and likes are visible to other members. Reports you make, and reports about your content, are stored for moderation.</p>
-<p><strong>Partner connection (optional).</strong> Only the mood and pregnancy-context snapshots you choose to publish are shared with the partner you invite. Your journals and health records are never shared.</p>
+<p><strong>Partner connection (optional).</strong> When you connect the partner you invite, your due date and number of babies are shared so they can follow your pregnancy week. Your mood is shared only if you choose to share it. Notes, hugs and requests you send each other are visible to both of you, and each of you can edit or delete your own notes; a deleted note is removed for both of you. Your journals and health records are never shared.</p>
+<p><strong>Notifications (optional).</strong> If you allow notifications, we store a device token for your account so we can tell you when your partner sends a note. It is removed when you sign out or delete your account.</p>
 <p><strong>Purchases.</strong> If you subscribe to Mella Plus, Apple or Google processes the payment. RevenueCat confirms your subscription status using your account identifier. We never receive your card details.</p>
 <p><strong>Diagnostics and analytics.</strong> If an error happens, crash diagnostics may be sent to Sentry. Screenshots, screen recording and personal data are disabled. Anonymous product-usage events may be sent to PostHog, for example "onboarding step opened", "screen viewed" or "purchase started". These events never include your name, email, account ID, due date, mood, symptoms, health values or anything you write. You can turn them off in Settings → "Share anonymous usage".</p>
 <h2>Ask Mella (AI chat)</h2>
 <p>Chat only starts after you agree to it. When you send a message, that message and a short part of the current conversation go through our secure server to OpenAI to generate a reply.</p>
 <ul>
 <li>Mella does not send your journals, health logs, community posts, partner data, name, email or full profile to the AI.</li>
-<li>Mella does not store chat transcripts on its servers. Leaving the chat clears it, unless you choose "Save for doctor", which saves that one question privately.</li>
+<li>Mella does not store chat transcripts on its servers. Your current conversation is kept only on your phone so you can pick it up later. It is removed when you start a new conversation, sign out or delete your account. "Save for doctor" saves that one question privately to your account.</li>
 <li>We ask OpenAI not to store responses. OpenAI may still keep submitted text for up to 30 days for abuse monitoring.</li>
 <li>Do not include identifying details you don't need to share. Ask Mella gives general information, not medical advice.</li>
 </ul>
-<p><strong>Dictation.</strong> On supported iPhones, dictation uses on-device speech recognition after you grant permission. Audio is not uploaded or saved by Mella.</p>
+<p><strong>Voice input.</strong> When you tap the microphone in Ask Mella or your journal, Mella uses your phone's on-device speech recognition if it is available. Otherwise the recording is sent through our secure server to OpenAI only to turn it into text, and the recording is then deleted. Mella never keeps audio. The text appears for you to review and edit before anything is sent or saved. The microphone is used only while you are speaking.</p>
 <h2>Service providers</h2>
 <p>We use these processors only to run Mella:</p>
 <ul>
-<li>Google Firebase: sign-in and secure record storage.</li>
+<li>Google Firebase: sign-in, secure record storage and notification delivery (with Apple Push Notification service on iPhone).</li>
 <li>Supabase: secure server functions for chat, account deletion and moderation.</li>
-<li>OpenAI: chat replies, only when you use Ask Mella.</li>
+<li>OpenAI: chat replies and voice-to-text, only when you use Ask Mella or voice input.</li>
 <li>RevenueCat, Apple and Google: subscriptions.</li>
 <li>Sentry: crash diagnostics.</li>
 <li>PostHog: anonymous usage analytics.</li>
